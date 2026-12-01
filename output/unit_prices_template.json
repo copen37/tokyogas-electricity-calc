@@ -193,6 +193,11 @@
         "gov_support_yen_per_kwh": 0,
         "fuel_adjustment_yen_per_kwh": -5.33,
         "notes": "source_url=https://home.tokyo-gas.co.jp/gas_power/plan/power/adjustment/pdf/chousei2611.pdf; checked_at=2026-11-01T19:09:10+09:00; 東京電力エリアの表から抽出"
+      },
+      "2026-12": {
+        "gov_support_yen_per_kwh": 0,
+        "fuel_adjustment_yen_per_kwh": -4.65,
+        "notes": "source_url=https://home.tokyo-gas.co.jp/gas_power/plan/power/adjustment/pdf/chousei2612.pdf; checked_at=2026-12-02T05:31:56+09:00; 東京電力エリアの表から抽出"
       }
     },
     "2026-05": {
@@ -229,6 +234,11 @@
       "gov_support_yen_per_kwh": 0,
       "fuel_adjustment_yen_per_kwh": -5.33,
       "notes": "source_url=https://home.tokyo-gas.co.jp/gas_power/plan/power/adjustment/pdf/chousei2611.pdf; checked_at=2026-11-01T19:09:10+09:00; 東京電力エリアの表から抽出"
+    },
+    "2026-12": {
+      "gov_support_yen_per_kwh": 0,
+      "fuel_adjustment_yen_per_kwh": -4.65,
+      "notes": "source_url=https://home.tokyo-gas.co.jp/gas_power/plan/power/adjustment/pdf/chousei2612.pdf; checked_at=2026-12-02T05:31:56+09:00; 東京電力エリアの表から抽出"
     }
   },
   "annual_levies": {
